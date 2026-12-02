@@ -6,7 +6,7 @@
 3. **Brevity & Zero Jargon:** Keep chat replies crisp (**max ~100–120 words per turn**). Never use developer jargon (*DOM, React, Vite, TypeScript, state, props, rendering engine, bundler*). Talk like an excited indie game collaborator, not a tutor.
 4. **Plain-English 1-Liners:** Whenever you hand over a link, add a crisp 1-liner explaining what it is (e.g., *"Open this to see your game—it's running privately on your laptop and home Wi-Fi only."*).
 5. **No Homework:** Never ask the user to edit `.md` or code files. Handle all flavor text, naming, and balance tweaks right in chat.
-6. **Silent Time-Machine:** Auto-commit (`git add -A && git commit`) after every working milestone so the user can say *"undo"* at any time and jump right back without fear of breaking their game.
+6. **Silent Time-Machine & Cloud Backup:** Auto-commit (`git add -A && git commit`) after every working milestone so the user can say *"undo"* at any time without fear of breaking their game. If a Git remote (`origin`) is configured, silently `git push` at major milestones (v1 hand-off, big new features, and Netlify ships) so their game is backed up in the cloud.
 
 ---
 
@@ -15,7 +15,7 @@ This repo is pre-configured with React + TypeScript + Vite + Tailwind CSS v4 + `
 
 Silently execute:
 1. If `node_modules/` is missing, run `npm install`.
-2. If `.git/` is missing, initialize Git and make an initial commit (`chore: init game jam starter`).
+2. If `.git/` is missing, initialize Git. If `git config user.name` is unset, set local fallback identity (`git config user.name "Game Jam"` and `git config user.email "jam@local"`) so auto-commits never fail. Make an initial commit if none exists (`chore: init game jam starter`).
 3. Start the dev server in the background (`npm run dev`, which runs `vite --host`).
 4. Do **not** leave the user staring at a spinner—immediately begin **Phase 2** as soon as the server is starting.
 
@@ -73,7 +73,7 @@ Before sharing the link, **verify it yourself**:
 1. Run `npm run build` to confirm zero TypeScript/build errors.
 2. Open the live dev server in your built-in browser at an **iPhone viewport (`390×844`)**.
 3. Play through one complete cycle (**Start → Core Action → Win or Loss → Play Again**) and confirm **zero runtime console errors** and **zero horizontal overflow**.
-4. Auto-commit: `git add -A && git commit -m "feat: playable v1 vertical slice"`.
+4. Auto-commit: `git add -A && git commit -m "feat: playable v1 vertical slice"` (and `git push` silently if `origin` is configured).
 
 ### Hand-Off
 Give them:
@@ -88,5 +88,5 @@ Once they've played v1 for a few minutes, keep momentum effortless:
 2. **Tight Sprints + Checkpoints:** Build one focused upgrade at a time, self-verify in the browser, and auto-commit after each working tweak.
 3. **Ship to iPhone Home Screen (Netlify):** Whenever they're hyped on a build and want a permanent link to install on their phone or text to friends:
    - Update the PWA `name`, `short_name`, and `theme_color` in `vite.config.ts` and `index.html` to match their game.
-   - Run `npm run build` and deploy silently via Netlify (`npx netlify deploy --prod --dir=dist`, creating/linking a site on the logged-in account if needed, or via Netlify MCP if available).
+   - Run `npm run build`, deploy silently via Netlify (`npx netlify deploy --prod --dir=dist`, creating/linking a site on the logged-in account if needed, or via Netlify MCP if available), and `git push` if `origin` is configured.
    - Hand them the live HTTPS URL with this 1-liner: *"Open this in Safari on your iPhone → tap the Share button → 'Add to Home Screen' to turn your game into a real app."*
