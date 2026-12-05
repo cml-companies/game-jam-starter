@@ -98,7 +98,7 @@ if ($LASTEXITCODE -ne 0) {
   Write-Host "Netlify CLI already logged in." -ForegroundColor DarkGray
 }
 
-# 6. Create private repo from template & clone to Desktop
+# 6. Create private repo from template & clone to C:\GameJam
 Write-Step "6/7 Creating game repo from template..."
 if (-not $TemplateRepo) {
   $TemplateRepo = Read-Host "Enter your template repo (e.g. yourusername/game-jam-starter)"
@@ -107,7 +107,7 @@ if (-not $RepoName) {
   $RepoName = Read-Host "Enter a new repo name for this PC (e.g. jam-bro1)"
 }
 
-$workspaceRoot = Join-Path ([Environment]::GetFolderPath("Desktop")) "GameJam"
+$workspaceRoot = "C:\GameJam"
 New-Item -ItemType Directory -Force -Path $workspaceRoot | Out-Null
 Set-Location $workspaceRoot
 

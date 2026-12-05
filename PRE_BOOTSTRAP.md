@@ -31,11 +31,11 @@ Your brothers never need to see this file. This gets both Windows PCs from zero 
 3. Follow the 3 quick prompts as the script runs:
    * **GitHub login:** Browser opens → sign into your GitHub account.
    * **Netlify login:** Browser opens → sign into your Netlify account.
-   * **Template & Repo name:** Enter `<YOUR_USERNAME>/game-jam-starter` and a name like `jam-bro1` (creates a **private** repo under your account and clones it to `Desktop\GameJam\jam-bro1`).
+   * **Template & Repo name:** Enter `<YOUR_USERNAME>/game-jam-starter` and a name like `jam-bro1` (creates a **private** repo under your account and clones it to `C:\GameJam\jam-bro1`).
 4. **Firewall check (IMPORTANT):** At the end, the script starts `npm run dev`. When **Windows Defender Firewall** pops up, check **Private networks** and click **Allow access**. Then press `Ctrl+C` to close PowerShell.
 
 ### Step 3: Hand Off to Your Brother
-1. Open `Desktop\GameJam\jam-bro1` in **Antigravity**.
+1. Open `C:\GameJam\jam-bro1` in **Antigravity**.
 2. Help him kick off the session with:
    > `/grill-me Read BOOTSTRAP.md and let's start`
    *(or just `Read BOOTSTRAP.md and let's start` if not using `/grill-me`)*
