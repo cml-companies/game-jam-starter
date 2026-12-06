@@ -11,7 +11,7 @@ Your brothers never need to see this file. This gets both Windows PCs from zero 
    gh repo create game-jam-starter --public --source=. --push
    ```
    *(Making the starter template **public** lets you run a single 1-line setup command on their PCs. Their actual game repos will be created **private**.)*
-2. Open `https://github.com/moose-b/game-jam-starter/settings` and check **"Template repository"**.
+2. Open `https://github.com/cml-companies/game-jam-starter/settings` and check **"Template repository"**.
 
 ---
 
@@ -25,13 +25,13 @@ Your brothers never need to see this file. This gets both Windows PCs from zero 
 1. Open **PowerShell** (Start Menu → type `PowerShell` → Enter).
 2. Paste this 1-liner:
    ```powershell
-   irm https://raw.githubusercontent.com/moose-b/game-jam-starter/main/setup-windows.ps1 | iex
+   irm https://raw.githubusercontent.com/cml-companies/game-jam-starter/main/setup-windows.ps1 | iex
    ```
    *(If you kept the starter repo private, just copy `setup-windows.ps1` from a USB stick and run `powershell -ExecutionPolicy Bypass -File .\setup-windows.ps1`.)*
 3. Follow the 3 quick prompts as the script runs:
-   * **GitHub login:** Browser opens → sign into your `moose-b` GitHub account.
+   * **GitHub login:** Browser opens → sign into your `cml-companies` GitHub account.
    * **Netlify login:** Browser opens → sign into your Netlify account.
-   * **Repo name:** Enter a name like `jam-bro1` (creates a **private** repo under `moose-b` from `moose-b/game-jam-starter` and clones it to `Desktop\GameJam\jam-bro1`).
+   * **Repo name:** Enter a name like `jam-bro1` (creates a **private** repo under `cml-companies` from `cml-companies/game-jam-starter` and clones it to `Desktop\GameJam\jam-bro1`).
 4. **Firewall check (IMPORTANT):** At the end, the script starts `npm run dev`. When **Windows Defender Firewall** pops up, check **Private networks** and click **Allow access**. Then press `Ctrl+C` to close PowerShell.
 
 ### Step 3: Hand Off to Your Brother
@@ -45,5 +45,5 @@ Your brothers never need to see this file. This gets both Windows PCs from zero 
 
 ## After the Weekend: Pushing a Winner to the App Store
 Because each PC is linked to a private repo on your GitHub and auto-pushes milestones:
-1. On your Mac: `gh repo clone moose-b/jam-bro1`
+1. On your Mac: `gh repo clone cml-companies/jam-bro1`
 2. Wrap with Capacitor / Xcode under your Apple Developer account and ship to TestFlight / App Store.
