@@ -7,7 +7,7 @@
 #>
 
 param(
-  [string]$TemplateRepo = "",
+  [string]$TemplateRepo = "moose-b/game-jam-starter",
   [string]$RepoName = ""
 )
 
