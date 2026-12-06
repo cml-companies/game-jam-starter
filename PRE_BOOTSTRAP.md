@@ -1,6 +1,6 @@
-# Host Pre-Bootstrap Runbook (Chris's Eyes Only)
+# PC Setup Guide
 
-Your brothers never need to see this file. This gets both Windows PCs from zero to fully wired (Antigravity + Google AI + GitHub + Netlify + Firewall) in ~5 minutes per PC.
+Quick checklist to get a Windows PC wired up for the weekend game jam (Antigravity + Google AI + GitHub + Netlify + Firewall) in ~5 minutes.
 
 ---
 
@@ -34,12 +34,12 @@ Your brothers never need to see this file. This gets both Windows PCs from zero 
    * **Repo name:** Enter a name like `jam-bro1` (creates a **private** repo under `cml-companies` from `cml-companies/game-jam-starter` and clones it to `Desktop\GameJam\jam-bro1`).
 4. **Firewall check (IMPORTANT):** At the end, the script starts `npm run dev`. When **Windows Defender Firewall** pops up, check **Private networks** and click **Allow access**. Then press `Ctrl+C` to close PowerShell.
 
-### Step 3: Hand Off to Your Brother
+### Step 3: Kick Off the Game Jam
 1. Open `Desktop\GameJam\jam-bro1` in **Antigravity**.
-2. Help him kick off the session with:
+2. Start the session with:
    > `/grill-me Read BOOTSTRAP.md and let's start`
    *(or just `Read BOOTSTRAP.md and let's start` if not using `/grill-me`)*
-3. Walk back to your Mac and build your own game alongside them!
+3. Time to build!
 
 ---
 
